@@ -1,0 +1,17 @@
+[
+    {"id":1,"title":"Laptop Gaming Pro 15.6","price":1299.99,"description":"Portátil gaming Ryzen 9, 16GB RAM, RTX 4060","category":"Gamer","image":"https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=500"},
+    {"id":2,"title":"Auriculares Inalámbricos Pro","price":149.99,"description":"Bluetooth con cancelación de ruido","category":"Audio","image":"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"},
+    {"id":3,"title":"Smartwatch Fit Band 5","price":89.99,"description":"Reloj inteligente con monitor cardíaco y GPS","category":"Wearables","image":"https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500"},
+    {"id":4,"title":"Teclado Mecánico RGB","price":79.99,"description":"Gamer switches azules retroiluminación","category":"Gamer","image":"https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500"},
+    {"id":5,"title":"Mouse Gamer Inalámbrico","price":59.99,"description":"Wireless 7200 DPI con RGB","category":"Gamer","image":"https://images.unsplash.com/photo-1527864550417-7fd91fc516a1?w=500"},
+    {"id":6,"title":"Monitor 4K Ultra HD 27","price":349.99,"description":"Monitor 4K UHD IPS 144Hz","category":"Gamer","image":"https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500"},
+    {"id":7,"title":"Webcam HD 1080p","price":49.99,"description":"Cámara streaming con micrófono","category":"Oficina","image":"https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=500"},
+    {"id":8,"title":"Disco SSD 1TB NVMe","price":99.99,"description":"3500MB/s velocidad lectura","category":"Almacenamiento","image":"https://images.unsplash.com/photo-1597872200969-2b65d56e2f46?w=500"},
+    {"id":9,"title":"Hub USB-C 7 en 1","price":39.99,"description":"Adaptador HDMI, USB 3.0, SD","category":"Oficina","image":"https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?w=500"},
+    {"id":10,"title":"Cargador Portátil 20000mAh","price":34.99,"description":"Batería carga rápida USB-C","category":"Accesorios","image":"https://images.unsplash.com/photo-1609091839312-d6ae0d5d37b6?w=500"},
+    {"id":11,"title":"Smart TV 50 Pulgadas 4K","price":399.99,"description":"Televisor inteligente Netflix","category":"TV","image":"https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500"},
+    {"id":12,"title":"Consola de Videojuegos Pro","price":499.99,"description":"Consola next-gen 4K 120fps 1TB","category":"Gamer","image":"https://images.unsplash.com/photo-1486401899868-0e435ed85128?w=500"},
+    {"id":13,"title":"Laptop Ultrabook 14","price":899.99,"description":"Portátil ligero para trabajo y estudio","category":"Productividad","image":"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"},
+    {"id":14,"title":"Mouse Óptico USB Basic","price":15.99,"description":"Mouse económico USB","category":"Accesorios","image":"https://images.unsplash.com/photo-1615663245850-93ea2c6fAdd3?w=500"},
+    {"id":15,"title":"Bocinas Stereo 2.1","price":69.99,"description":"Bocinas con subwoofer para PC","category":"Audio","image":"https://images.unsplash.com/photo-1545454675-3531b5430709?w=500"}
+]
